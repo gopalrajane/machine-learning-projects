@@ -1,5 +1,13 @@
 
-ames-house-prices/train.csv
+# Raw datasets and generated artifacts
+*.csv
+*.zip
+*.gz
+*.parquet
+*.h5
+*.joblib
+.ipynb_checkpoints/
+*.html
 
 # Python
 __pycache__/
@@ -8,8 +16,6 @@ __pycache__/
 venv/
 
 # Notebooks and generated reports
-.ipynb_checkpoints/
-*.html
 
 # Environment and runtime files
 .env

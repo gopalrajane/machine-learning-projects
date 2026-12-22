@@ -1,156 +1,24 @@
-# 🧠 Machine Learning Pipeline
+# Machine Learning Projects
 
-A collection of machine learning workflows built using Python in Visual Studio Code. This repository focuses on the essential steps of the machine learning pipeline, including data cleaning, preprocessing, exploratory data analysis (EDA), feature engineering, model training, and evaluation.
+Hands-on machine learning workflows covering data cleaning, EDA, preprocessing, feature engineering, model training, evaluation, and deployment experiments.
 
-The goal of this repository is to strengthen my machine learning fundamentals through hands-on practice with real-world datasets.
+## Subprojects
 
----
+- [Titanic](./Titanic/) - Classification, feature engineering, model training, and a Flask survival-prediction API. Stack: Python, pandas, scikit-learn, Flask, Gunicorn, pickle.
+- [housing-price](./housing-price/) - Housing-price regression workflow. Stack: Python, pandas, Jupyter Notebook.
+- [ames-house-prices](./ames-house-prices/) - Ames house-prices modeling data and competition notebook. Stack: Python, pandas, Jupyter Notebook.
+- [Geldium_Delinquency_AI](./Geldium_Delinquency_AI/) - Delinquency prediction and synthetic-dataset analysis. Stack: Python, pandas, Jupyter Notebook.
+- [predictive-maintenance-system](./predictive-maintenance-system/) - Predictive-maintenance data analysis and notebook workflow. Stack: Python, pandas, scikit-learn, Jupyter Notebook.
 
-## 🚀 Features
-
-- 📊 Data Cleaning
-- 🔍 Exploratory Data Analysis (EDA)
-- 🛠️ Data Preprocessing
-- ✨ Feature Engineering
-- 📈 Data Visualization
-- 🤖 Model Training
-- 📏 Model Evaluation
-- 💾 Working with Multiple Datasets
-
----
-
-## 🛠️ Technologies & Libraries
+## Core Stack
 
 - Python
-- Pandas
+- pandas
 - NumPy
+- scikit-learn
+- Jupyter Notebook
+- Flask
 - Matplotlib
-- Scikit-learn (sklearn)
-- Visual Studio Code (VS Code)
+- Git
 
----
-
-```
-
----
-
-## 📚 Topics Covered
-
-- Handling Missing Values
-- Removing Duplicates
-- Outlier Detection
-- Data Transformation
-- Feature Scaling
-- Encoding Categorical Data
-- Feature Selection
-- Train-Test Split
-- Model Building
-- Model Evaluation Metrics
-
----
-
-## 📈 Machine Learning Workflow
-
-```
-Dataset
-   │
-   ▼
-Data Cleaning
-   │
-   ▼
-Data Preprocessing
-   │
-   ▼
-Exploratory Data Analysis
-   │
-   ▼
-Feature Engineering
-   │
-   ▼
-Model Training
-   │
-   ▼
-Model Evaluation
-```
-
----
-
-## 📦 Installation
-
-Clone the repository:
-
-Go to the project directory:
-
-```bash
-cd machine_learning_Project
-```
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
----
-
-## ▶️ Running the Project
-
-Run any Python script:
-
-```bash
-python filename.py
-```
-
-Or open the notebooks in VS Code or Jupyter Notebook.
-
----
-
-## 📖 Learning Goals
-
-This repository is created to practice and improve skills in:
-
-- Data Cleaning
-- Data Analysis
-- Data Visualization
-- Machine Learning
-- Python Programming
-- Scikit-learn
-- Problem Solving
-
----
-
-## 📌 Future Improvements
-
-- Add more real-world datasets
-- Implement classification algorithms
-- Implement regression algorithms
-- Hyperparameter tuning
-- Cross-validation
-- Model deployment with Flask/FastAPI
-- Deep Learning projects
-- End-to-End Machine Learning projects
-
----
-
-## 🤝 Contributing
-
-Suggestions, improvements, and contributions are always welcome.
-
-Feel free to fork this repository and submit a pull request.
-
----
-
-## ⭐ If you found this repository helpful
-
-Please consider giving it a ⭐ to support the project.
-
----
-
-## 👨‍💻 Author
-
-**Gopal Rajane**
-
-- GitHub: https://github.com/gopalrajane
-- LinkedIn: https://www.linkedin.com/in/gopal-rajane/
-
----
+Open each subproject directory for its available datasets, notebooks, and deployment files.
